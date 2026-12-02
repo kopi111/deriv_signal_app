@@ -1,6 +1,6 @@
 # Signal Desk forward record
 
-Tracking since the playbook was built: **2026-09-18 16:52 UTC**. Updated 2026-11-25 13:13 UTC.
+Tracking since the playbook was built: **2026-09-18 16:52 UTC**. Updated 2026-12-02 14:13 UTC.
 
 R = multiples of the amount risked per trade (risk $10 a trade: +1R = +$10, -1R = -$10). Spread is already charged.
 
@@ -9,7 +9,7 @@ R = multiples of the amount risked per trade (risk $10 a trade: +1R = +$10, -1R 
 | Market | TF | Strategy | Proven | Closed | Won | Lost | Total R | PF | Open |
 |---|---|---|---|---|---|---|---|---|---|
 
-**Not checked this run:** R_100 - ws.derivws.com: server rejected WebSocket connection: HTTP 520; red.binaryws.com: timed out during opening handshake; green.binaryws.com: server rejected WebSocket connection: HTTP 520; blue.binaryws.com: server rejected WebSocket connection: HTTP 520
+**Not checked this run:** R_100 - ws.derivws.com: server rejected WebSocket connection: HTTP 520; red.binaryws.com: server rejected WebSocket connection: HTTP 520; green.binaryws.com: server rejected WebSocket connection: HTTP 520; blue.binaryws.com: server rejected WebSocket connection: HTTP 520
 
 **Not checked this run:** 1HZ100V - ws.derivws.com: server rejected WebSocket connection: HTTP 520; red.binaryws.com: server rejected WebSocket connection: HTTP 520; green.binaryws.com: server rejected WebSocket connection: HTTP 520; blue.binaryws.com: server rejected WebSocket connection: HTTP 520
 

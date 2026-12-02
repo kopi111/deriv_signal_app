@@ -1,6 +1,6 @@
 {
  "playbook_generated": "2026-09-18T16:52:40+00:00",
- "updated": "2026-11-25 13:13",
+ "updated": "2026-12-02 14:13",
  "overall": {
   "closed": 0,
   "wins": 0,
@@ -10,7 +10,7 @@
  "failures": [
   {
    "symbol": "R_100",
-   "error": "ws.derivws.com: server rejected WebSocket connection: HTTP 520; red.binaryws.com: timed out during opening handshake; green.binaryws.com: server rejected WebSocket connection: HTTP 520; blue.binaryws.com: server rejected WebSocket connection: HTTP 520"
+   "error": "ws.derivws.com: server rejected WebSocket connection: HTTP 520; red.binaryws.com: server rejected WebSocket connection: HTTP 520; green.binaryws.com: server rejected WebSocket connection: HTTP 520; blue.binaryws.com: server rejected WebSocket connection: HTTP 520"
   },
   {
    "symbol": "1HZ100V",
